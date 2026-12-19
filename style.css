@@ -1,0 +1,23 @@
+body{
+    background-color: #161131;
+    font-family: Arial, sans-serif;
+    color: #bcd7cd;
+}
+/* type : tous les titres h2 */
+h2{color:#cf7955;}
+
+/* classe : <p classe="presentation" >*/
+.presentation { font-size: 1.1rem; }
+
+/* identifiant : <img id="photo" */
+#photo { border: 4px solid #F2B705; }
+
+/*descandant : les liens dans <nav> */
+nav a {
+    color: #0E4D2F;
+    font-weight: bold;
+}
+
+/*pseuso-classe : au survol */
+nav a:hover { color: #C85518; }
+
